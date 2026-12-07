@@ -46,7 +46,7 @@
 	#Restrict all entities from specific mods
 	#Format: modid@distance
 	#Example: somemod@5000 restricts all entities from 'somemod'
-	restricted_mods = ['scguns@1000', 'born_in_chaos_v1@500']
+	restricted_mods = ['scguns:cogknight@1000', 'born_in_chaos_v1@750']
 
 [structure_restrictions]
 	#Enable structure generation restrictions by distance
