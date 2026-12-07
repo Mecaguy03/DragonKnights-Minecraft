@@ -32,8 +32,11 @@ services:
         StarrFluff
       CURSEFORGE_FILES: |
       SERVER_NAME: "DragonKnights"
+      CF_FORCE_SYNCHRONIZE: "true"
       CF_EXCLUDE_MODS: |
         c2me
+        distant-horizons
+        create-infinite-railways
     restart: "no"
     volumes:
       - "./data:/data"
