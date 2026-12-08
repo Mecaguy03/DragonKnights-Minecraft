@@ -26,6 +26,7 @@ services:
       DIFFICULTY: "2"
       PVP: "false"
       LEVEL: "DKWorld"
+      SEED: "-1796254574023169199"
       SPAWN_PROTECTION: "32"
       MAX_WORLD_SIZE: "24000"
       OPS: |-
