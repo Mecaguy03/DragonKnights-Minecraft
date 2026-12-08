@@ -38,7 +38,7 @@ services:
         c2me
         distant-horizons
         create-infinite-railways
-        railways-untold
+        railwaysuntold
     restart: "no"
     volumes:
       - "./data:/data"
