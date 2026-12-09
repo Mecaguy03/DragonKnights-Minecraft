@@ -26,7 +26,7 @@ services:
       DIFFICULTY: "2"
       PVP: "false"
       LEVEL: "DKWorld"
-      SEED: "-1796254574023169199"
+      SEED: "60494221335944024"
       SPAWN_PROTECTION: "32"
       MAX_WORLD_SIZE: "24000"
       OPS: |-
@@ -34,11 +34,6 @@ services:
       CURSEFORGE_FILES: |
       SERVER_NAME: "DragonKnights"
       CF_FORCE_SYNCHRONIZE: "true"
-      CF_EXCLUDE_MODS: |
-        c2me
-        distant-horizons
-        create-infinite-railways
-        railways-untold
     restart: "no"
     volumes:
       - "./data:/data"
