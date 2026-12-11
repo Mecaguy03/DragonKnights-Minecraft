@@ -2,7 +2,7 @@
 
 services:
   mc:
-    mem_limit: "32g"
+    mem_limit: "6g"
     image: itzg/minecraft-server:java21
     tty: true
     stdin_open: true
@@ -17,8 +17,8 @@ services:
       TYPE: "AUTO_CURSEFORGE"
       VERSION: "1.21.1"
       CF_PAGE_URL: "https://www.curseforge.com/minecraft/modpacks/dragonknights-2026"
-      INIT_MEMORY: "16384M"
-      MAX_MEMORY: "28672M"
+      INIT_MEMORY: "2048M"
+      MAX_MEMORY: "4608M"
       MAX_PLAYERS: "25"
       MOTD: "Rerr Rerr"
       USE_MEOWICE_FLAGS: "true"
@@ -37,7 +37,6 @@ services:
       CF_EXCLUDE_MODS: |
         chunky
         c2me
-      CF_FORCE_REINSTALL_MODLOADER: "true"
     restart: "no"
     volumes:
       - "./data:/data"
