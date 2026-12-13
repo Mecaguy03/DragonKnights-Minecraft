@@ -19,6 +19,7 @@ services:
       CF_PAGE_URL: "https://www.curseforge.com/minecraft/modpacks/dragonknights-2026"
       INIT_MEMORY: "4096M"
       MAX_MEMORY: "12288M"
+      ALLOW_FLIGHT: "TRUE"
       MAX_PLAYERS: "25"
       MOTD: "Rerr Rerr"
       USE_MEOWICE_FLAGS: "true"
