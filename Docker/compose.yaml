@@ -38,6 +38,6 @@ services:
       CF_EXCLUDE_MODS: |
         chunky
         c2me
-    restart: "no"
+    restart: "on-failure"
     volumes:
       - "./data:/data"
