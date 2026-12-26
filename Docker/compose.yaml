@@ -33,6 +33,7 @@ services:
       OPS: |-
         StarrFluff
       CURSEFORGE_FILES: |
+      CF_DOWNLOADS_REPO: "/data/downloads"
       SERVER_NAME: "DragonKnights"
       CF_FORCE_SYNCHRONIZE: "true"
       CF_EXCLUDE_MODS: |
